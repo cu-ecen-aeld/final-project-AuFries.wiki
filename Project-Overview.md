@@ -14,11 +14,10 @@ This project is a battery-powered environmental monitoring hub running Linux dep
 ## Project Goals
 Top: Design a featured and robust embedded Linux system
 1) Incorporate multiple open-source drivers 
-2) Write a custom driver for a sensor
-3) Display real-time measurements from sensors to an LCD
-4) Implement power-saving strategies on Linux for battery-powered devices
-5) Implement safe-shutdown
-6) Synchronize internal time with RTC
+2) Display real-time measurements from sensors to an LCD
+3) Implement power-saving strategies on Linux for battery-powered devices
+4) Implement safe-shutdown
+5) Synchronize internal time with RTC
 
 # Target Build System
 
@@ -34,7 +33,6 @@ Top: Design a featured and robust embedded Linux system
 # New Content
 * Device tree overlay
 * U-boot
-* Writing custom driver
 * Power management
 * Safe-shutdown
 * RTC synchronization
@@ -43,3 +41,7 @@ Top: Design a featured and robust embedded Linux system
 
 
 # Source Code Organization
+
+envhub-fw is this repo and contains buildroot, board-integration, kernel config/DT, and packaging.
+
+[envhub-app](https://github.com/AuFries/envhub-app) contains userspace daemons/libs/tools
