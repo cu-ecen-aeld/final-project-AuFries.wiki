@@ -27,9 +27,19 @@ Top: Design a featured and robust embedded Linux system
 # Open Source Projects Used
 
 # Previously Discussed Content
+* Buildroot setup and building with external packages
+* Init daemons
+* Using existing drivers
 
 # New Content
+* Device tree overlay
+* U-boot
+* Writing custom driver
+* Power management
+* Safe-shutdown
+* RTC synchronization
 
 # Shared Material
+
 
 # Source Code Organization
